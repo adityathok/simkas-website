@@ -1,0 +1,16 @@
+{
+  "name": "Simkas Web",
+  "short_name": "Simkas",
+  "description": "Simkas Web Application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#020618",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
